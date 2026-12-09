@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Marks Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="page-container">
+        <section class="calculator-card" aria-labelledby="page-title">
+            <header class="card-header">
+                <p class="eyebrow">ARRAY PRACTICE · TASK 02</p>
+                <h1 id="page-title">Student Marks Calculator</h1>
+                <p class="subtitle">Add student marks and calculate the class statistics.</p>
+            </header>
+
+            <form id="marks-form" class="input-row" novalidate>
+                <label class="sr-only" for="mark-input">Enter a mark</label>
+                <input
+                    type="number"
+                    id="mark-input"
+                    name="mark"
+                    min="0"
+                    max="100"
+                    step="any"
+                    placeholder="Enter a mark (0–100)"
+                    inputmode="decimal"
+                    autocomplete="off"
+                >
+                <button class="button button-primary" type="submit">Add Mark</button>
+                <button class="button button-secondary" type="button" id="calculate-button">Calculate</button>
+                <button class="button button-reset" type="button" id="reset-button">Reset</button>
+            </form>
+
+            <p id="status-message" class="status-message" role="status" aria-live="polite">
+                Enter a mark and select Add Mark to begin.
+            </p>
+
+            <section class="marks-section" aria-labelledby="marks-title">
+                <div class="section-heading">
+                    <h2 id="marks-title">Entered Marks</h2>
+                    <span id="mark-count" class="count-badge">0 marks</span>
+                </div>
+                <ul id="marks-list" class="marks-list">
+                    <li class="empty-state">No marks added yet.</li>
+                </ul>
+            </section>
+
+            <section class="results-section" aria-labelledby="results-title">
+                <div class="section-heading">
+                    <h2 id="results-title">Calculation Results</h2>
+                    <span id="result-status" class="result-status">Not calculated</span>
+                </div>
+                <div class="results-grid" aria-live="polite">
+                    <article class="result-item">
+                        <span class="result-label">Total Marks</span>
+                        <strong id="total-result">—</strong>
+                    </article>
+                    <article class="result-item">
+                        <span class="result-label">Average Marks</span>
+                        <strong id="average-result">—</strong>
+                    </article>
+                    <article class="result-item">
+                        <span class="result-label">Highest Mark</span>
+                        <strong id="highest-result">—</strong>
+                    </article>
+                    <article class="result-item">
+                        <span class="result-label">Lowest Mark</span>
+                        <strong id="lowest-result">—</strong>
+                    </article>
+                </div>
+            </section>
+
+            <p class="helper-text">Marks are accepted from 0 to 100. Use Calculate after adding all marks.</p>
+        </section>
+        <footer class="page-footer">Student Marks Calculator · JavaScript Array Assignment</footer>
+    </main>
+</body>
+</html>

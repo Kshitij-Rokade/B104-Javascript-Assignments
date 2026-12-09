@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple to-do list manager built with HTML, CSS and JavaScript arrays.">
+    <title>To-Do List Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="app-card">
+        <header class="app-header">
+            <p class="eyebrow">ARRAYS · JAVASCRIPT PRACTICE</p>
+            <h1>To-Do List Manager</h1>
+            <p class="subtitle">Add tasks, remove completed plans from your list, or clear everything.</p>
+        </header>
+
+        <section class="task-entry" aria-label="Add a task">
+            <label for="taskInput">New task</label>
+            <div class="input-row">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="e.g. Complete JavaScript assignment"
+                    maxlength="120"
+                    autocomplete="off"
+                >
+                <button type="button" id="addTaskButton" class="button button-primary">Add Task</button>
+            </div>
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </section>
+
+        <section class="list-section" aria-label="Your tasks">
+            <div class="list-heading">
+                <div>
+                    <h2>Your tasks</h2>
+                    <p id="taskCount" class="task-count">0 tasks</p>
+                </div>
+                <button type="button" id="clearAllButton" class="button button-secondary">Clear All</button>
+            </div>
+
+            <ul id="taskList" class="task-list" aria-live="polite">
+                <li class="empty-state">No tasks yet. Add your first task above.</li>
+            </ul>
+        </section>
+
+        <footer class="app-footer">
+            <span>Built with HTML, CSS and JavaScript</span>
+            <span>Tasks are managed in a JavaScript array.</span>
+        </footer>
+    </main>
+</body>
+</html>

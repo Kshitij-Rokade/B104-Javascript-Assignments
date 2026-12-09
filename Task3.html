@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3. Search in an Array</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="page">
+        <header class="page-header">
+            <p class="eyebrow">JAVASCRIPT · ARRAY ASSIGNMENT</p>
+            <h1>3. Search in an Array</h1>
+            <p class="subtitle">Find an item in a predefined array and see the matching value highlighted.</p>
+        </header>
+
+        <section class="search-card" aria-labelledby="search-heading">
+            <div class="section-heading">
+                <div>
+                    <p class="step-label">ARRAY SEARCH</p>
+                    <h2 id="search-heading">Find a value</h2>
+                </div>
+                <span class="array-count" id="array-count">0 items</span>
+            </div>
+
+            <form id="search-form" class="search-form">
+                <label class="sr-only" for="search-input">Value to search</label>
+                <input
+                    id="search-input"
+                    name="search"
+                    type="text"
+                    placeholder="Enter a value, e.g. Audi"
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit">Search</button>
+                <button type="button" class="secondary-button" id="reset-button">Reset</button>
+            </form>
+
+            <div class="result-box" id="result-box" aria-live="polite" aria-atomic="true">
+                <span class="result-label">RESULT</span>
+                <p id="result-message">Enter a value above and select Search.</p>
+            </div>
+        </section>
+
+        <section class="array-card" aria-labelledby="array-heading">
+            <div class="section-heading">
+                <div>
+                    <p class="step-label">PREDEFINED DATA</p>
+                    <h2 id="array-heading">Available array values</h2>
+                </div>
+                <span class="hint">A match will be highlighted</span>
+            </div>
+            <div class="array-list" id="array-list" aria-label="Array values"></div>
+        </section>
+
+        <footer class="footer">
+            <p>JavaScript Practice · Array Search</p>
+        </footer>
+    </main>
+</body>
+</html>

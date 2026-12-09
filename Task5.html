@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5. Sort Names Alphabetically</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="page">
+        <header class="page-heading">
+            <p class="eyebrow">ARRAY OPERATIONS · TASK 05</p>
+            <h1>Sort Names Alphabetically</h1>
+            <p class="subtitle">Add names to the list, then arrange them from A to Z.</p>
+        </header>
+
+        <section class="app-card" aria-labelledby="app-title">
+            <div class="card-heading">
+                <div>
+                    <p class="step-label">ARRAY PRACTICE</p>
+                    <h2 id="app-title">5. Sort Names Alphabetically</h2>
+                </div>
+                <span class="count-badge" id="nameCount">5 names</span>
+            </div>
+
+            <form id="nameForm" class="controls">
+                <label class="visually-hidden" for="nameInput">Enter a name</label>
+                <input
+                    type="text"
+                    id="nameInput"
+                    placeholder="Enter a name"
+                    maxlength="50"
+                    autocomplete="off"
+                >
+                <button type="submit" class="button add-button">Add Name</button>
+                <button type="button" id="sortButton" class="button sort-button">Sort</button>
+                <button type="button" id="resetButton" class="button reset-button">Reset</button>
+            </form>
+
+            <p id="message" class="message" role="status" aria-live="polite">
+                Sample names are loaded. Add more names or sort the list.
+            </p>
+
+            <div class="list-panel">
+                <div class="list-panel-heading">
+                    <h3>Names</h3>
+                    <span id="listStatus">Original order</span>
+                </div>
+                <ul id="nameList" class="name-list" aria-label="Names"></ul>
+                <p id="emptyState" class="empty-state" hidden>
+                    No names yet. Enter a name above to get started.
+                </p>
+            </div>
+
+            <div class="card-footer">
+                <span>Tip: Press <kbd>Enter</kbd> to add a name.</span>
+                <button type="button" id="clearButton" class="text-button">Clear list</button>
+            </div>
+        </section>
+
+        <footer class="page-footer">
+            <p>JavaScript Array Assignment · Task 5</p>
+        </footer>
+    </main>
+</body>
+</html>
